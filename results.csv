@@ -1,0 +1,3 @@
+﻿Study,Outcome,Reported finding,Scope and limitations,Source status
+Sable XL v3,Development milestone,"Reported 1,002,947,281 parameters; 47 layers; 28,200 base-step historical checkpoint summary.",Latest checkpoint and training logs need audit; not a model-quality or consciousness claim.,Prior research summary; original file fingerprint not freshly checked in this release
+Sable XL historical,Within-run timing,Earlier steps 630–700: 26.00 s/step; later steps 710–800: 7.92 s/step.,Different windows from historical approximately 695M-parameter model; not a matched CERP test.,Prior research summary; original file fingerprint not freshly checked in this release

@@ -1,0 +1,8 @@
+﻿Study,Pair,Phase,Historical seconds,Guarded seconds,Historical audit seconds,Guarded audit seconds,Elapsed reduction percent,Logical requests per arm,Source status,Measurement limitation
+CERP171,0,Warm-up,13.883437199983746,10.72825919999741,6.632005100080278,5.446181199979037,22.726202125148298,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,1,Primary,13.655571400013287,13.235541999980342,6.501174900040496,6.553617500059772,3.0758830057637576,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,2,Primary,13.720615400001407,13.403866299951915,6.543166499992367,6.604445300064981,2.3085633611555023,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,3,Primary,13.865286300017033,13.375200100010261,6.601302000053693,6.598705100012012,3.5346273376711257,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,4,Primary,13.965100900037214,13.258262099989224,6.672441900067497,6.531715199991595,5.061465757444738,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,5,Primary,13.825357399997301,13.369159299996682,6.577713000006042,6.501142999972217,3.299720121526184,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement
+CERP171,6,Primary,13.793668500031345,13.390483300026972,6.629806499986444,6.585312000010163,2.9229729567841645,4096,Original report fingerprint matched,Timing comparison only; no electrical energy measurement

@@ -1,0 +1,6 @@
+﻿Study,Basis,Original pooled TVD,Fused pooled TVD,Fused minus original,Direction,Source status,Limitation
+QERP101,Z,0.2192431553,0.2039144158,-0.015328739499999994,improved,Consolidated original report fingerprint matched,Provider raw results not independently re-evaluated; lower TVD is better
+QERP101,X,0.370717367,0.3828545194,0.012137152399999962,worsened,Consolidated original report fingerprint matched,Provider raw results not independently re-evaluated; lower TVD is better
+QERP101,Y,0.379009276,0.3769972369,-0.0020120391000000293,improved,Consolidated original report fingerprint matched,Provider raw results not independently re-evaluated; lower TVD is better
+QERP101,Z_X5Y7,0.2009747029,0.1935078356,-0.007466867299999985,improved,Consolidated original report fingerprint matched,Provider raw results not independently re-evaluated; lower TVD is better
+QERP101,Z_Y5X7,0.2022137343,0.1947912155,-0.0074225188,improved,Consolidated original report fingerprint matched,Provider raw results not independently re-evaluated; lower TVD is better

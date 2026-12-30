@@ -1,0 +1,6 @@
+﻿Study,Workload,Counter-derived reduction versus ordinary percent,Source status,Limitation
+CERP112,Homogeneous 100% repeated-request condition,87.0795423651354,Prior research summary or archive replay; fresh report check pending,Uncalibrated GPU-counter observations; not universal or independently measured electrical savings
+CERP121,64-request homogeneous,89.65923591727429,Prior research summary or archive replay; fresh report check pending,Uncalibrated GPU-counter observations; not universal or independently measured electrical savings
+CERP122 replication 1,64-request homogeneous,90.26356210574096,Prior research summary or archive replay; fresh report check pending,Uncalibrated GPU-counter observations; not universal or independently measured electrical savings
+CERP122 replication 2,64-request homogeneous,88.65291975091058,Prior research summary or archive replay; fresh report check pending,Uncalibrated GPU-counter observations; not universal or independently measured electrical savings
+CERP121–122 post-hoc pool,64-request homogeneous,89.53556213285017,Prior research summary or archive replay; fresh report check pending,Uncalibrated GPU-counter observations; not universal or independently measured electrical savings

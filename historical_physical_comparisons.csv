@@ -1,0 +1,7 @@
+﻿Study,Comparison,Metric,Reported value,Unit,Limitation
+QERP052,250 to 0 microseconds configured delay,Provider duration reduction,95.199,percent,Different delay settings; not universal speedup
+QERP052,250 to 0 microseconds configured delay,Charged usage reduction,66.667,percent,"Usage accounting, not electrical energy"
+QERP052,250 to 0 microseconds configured delay,Joint TVD worsening,15.567,percent,Negative output-quality result retained
+QERP063,156-qubit comparison,Original duration,0.578546816,seconds,Hardware-specific
+QERP063,156-qubit comparison,Optimized duration,0.506596992,seconds,Hardware-specific
+QERP063,156-qubit comparison,Duration reduction,12.4363,percent,Not electrical energy

@@ -1,0 +1,10 @@
+﻿Study,Comparator,Statistic,GPU-counter reduction percent,Source status,Limitation
+CERP040,Original eager,Mean of configuration-level median reductions,58.300108,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP040,Original eager,Pooled energy reduction,48.589073,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP040,Original graph,Mean of configuration-level median reductions,30.39,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP040,Original graph,Pooled energy reduction,25.64,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP040,Original eager,Best BF16 configuration,78.079933,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP041,Original eager,Mean reduction,58.594075,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP041,Original eager,Summed reduction,49.17584,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP041,Original graph,Mean reduction,34.123212,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies
+CERP041,Original graph,Summed reduction,25.90807,Prior research summary; fresh source report fingerprint check pending,Native GPU counter only; CERP130 calibration discrepancy applies

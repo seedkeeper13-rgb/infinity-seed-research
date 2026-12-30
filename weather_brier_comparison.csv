@@ -1,0 +1,3 @@
+﻿Study,Scope,Resolved observations,Baseline Brier,Engine Brier,Relative improvement percent,Source status,Limitation
+ECCC historical research,Historical evaluation,100,0.28065827738227606,0.2485737408478065,11.43188678906063,Original report fingerprint matched,Retrospective only; no prospective or production authorization
+ECCC historical research,Reserved retrospective outcome,1,0.20444911217802164,0.2521246325488505,-23.31901560390046,Original report fingerprint matched,Retrospective only; no prospective or production authorization

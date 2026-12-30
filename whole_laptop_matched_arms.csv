@@ -1,0 +1,13 @@
+﻿Study,Pair,Mode,Elapsed seconds,Integrated discharge-rate estimate J,Capacity-change estimate J,Integrated average W,Capacity corroboration screen,Study original energy and power screens,Source status,Measurement limitation
+CERP134,1,ordinary,70.68898300000001,3509.7071729303075,4226.4,49.64998821570693,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP134,1,extended,54.186467799998354,2100.561923646974,2419.2,38.76543367617399,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP134,2,extended,51.741895749932155,2088.2805365535914,2217.6,40.35956754747104,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP134,2,ordinary,76.69874919997528,3729.591046873222,4431.6,48.62649111981116,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP136,1,extended,51.59078894997947,1988.344374384129,2502.0,38.540685553616065,False,failed,Prior console record; fresh source check pending,Battery-controller estimates; no independent electrical calibration
+CERP136,1,ordinary,83.8648910500342,4082.2837073127243,4557.6,48.676909445660804,True,failed,Prior console record; fresh source check pending,Battery-controller estimates; no independent electrical calibration
+CERP136,2,ordinary,80.09902394999517,3869.96151248831,4514.4,48.31471498209864,True,failed,Prior console record; fresh source check pending,Battery-controller estimates; no independent electrical calibration
+CERP136,2,extended,51.77255915000569,2046.3999008557705,2419.2,39.52672872373444,True,failed,Prior console record; fresh source check pending,Battery-controller estimates; no independent electrical calibration
+CERP137,1,extended,50.39532384998165,1948.0584862099695,2379.6,38.65554058168194,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP137,1,ordinary,78.62545195000712,3839.713411900561,4431.6,48.83550194842744,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP137,2,ordinary,77.0044979500235,3806.395723089458,4435.2,49.43082319113147,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration
+CERP137,2,extended,52.544681400002446,2068.0188032754018,2296.8,39.35733832949467,True,passed,Original report fingerprint matched,Battery-controller estimates; no independent electrical calibration

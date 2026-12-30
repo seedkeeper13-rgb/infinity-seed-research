@@ -1,0 +1,7 @@
+﻿Model or experiment,Metric,Reported value,Unit,Source status and limitation
+Sable XL v3,Reported parameter count,1002947281,parameters,Prior model specification; latest checkpoint audit pending
+Sable XL v3,Reported layers,47,layers,Prior model specification; latest checkpoint audit pending
+Earlier Sable architecture,Reported layers,42,layers,Earlier design record; configurations differ
+Sable XL v3,Historical checkpoint summary base steps,28200,steps,Reported milestone; primary logs not yet audited
+Sable XL historical ~695M model,Earlier steps 630–700,26.0,seconds/step,Within-run window; not matched optimization comparison
+Sable XL historical ~695M model,Later steps 710–800,7.92,seconds/step,Within-run window; not matched optimization comparison

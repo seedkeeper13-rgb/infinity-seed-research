@@ -1,0 +1,9 @@
+﻿Study,Metric,Value,Unit,Scope
+QERP101,Physical jobs,4,jobs,Two per comparison arm
+QERP101,Physical shots,81920,shots,"4 jobs × 20,480 shots"
+QERP101,Charged QPU time,16,seconds,Provider charged time; not energy
+QERP101,Historical mean execution duration,1258901504,nanoseconds,Provider circuit execution duration
+QERP101,Direct fused mean execution duration,1256116352,nanoseconds,Provider circuit execution duration
+QERP101,Comparisons improved,32,comparisons,Of 47 total
+QERP101,Comparisons worsened,12,comparisons,Of 47 total
+QERP101,Comparisons unchanged,3,comparisons,Of 47 total

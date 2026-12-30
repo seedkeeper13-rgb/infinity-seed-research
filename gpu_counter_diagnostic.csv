@@ -1,0 +1,9 @@
+﻿Study,Block,Profile,Native counter J,Counter implied average W,Arithmetic mean sampled power W,Trapezoid sampled power J,Source status,Limitation
+CERP130,1,idle,2344.456,78.14575824721504,6.422404958677686,191.636491007525,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,1,copy_burst,4292.099,143.0685281126165,3.137289256198347,94.150474433425,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,2,copy_burst,2183.633,72.78701356369966,3.161074380165289,94.860159880625,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,2,idle,3315.782,110.5251605445588,2.9169256198347107,87.51014413535,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,3,idle,2431.581,81.05209305490985,2.921,87.632727841975,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,3,copy_burst,3779.488,125.98800099069318,3.230413223140496,96.9413398156,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,4,copy_burst,2288.08,76.26889300759103,3.253876033057851,97.657035814325,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established
+CERP130,4,idle,2662.896,88.76186176699744,2.9563553719008264,88.69395664059999,Original report fingerprint matched,Two telemetry signals disagree substantially; absolute calibration not established

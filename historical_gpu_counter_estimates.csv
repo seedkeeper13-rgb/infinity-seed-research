@@ -1,0 +1,5 @@
+﻿Study,Scope,Counter-derived reduction versus ordinary percent,Counter-derived incremental reduction versus incumbent percent,Historical homogeneous screen,Source status,Limitation
+CERP121,64 homogeneous,89.65923591727429,39.75211750076254,True,Prior archival evidence replay; fresh source fingerprint check pending,Not calibrated physical GPU energy; see CERP130 discrepancy
+CERP122 run 1,64 homogeneous,90.26356210574096,28.829269195874762,True,Prior archival evidence replay; fresh source fingerprint check pending,Not calibrated physical GPU energy; see CERP130 discrepancy
+CERP122 run 2,64 homogeneous,88.65291975091058,22.36039780211103,True,Prior archival evidence replay; fresh source fingerprint check pending,Not calibrated physical GPU energy; see CERP130 discrepancy
+CERP125,128 homogeneous,85.65590506471118,-6.534999981020562,False,Prior archival evidence replay; fresh source fingerprint check pending,Not calibrated physical GPU energy; see CERP130 discrepancy

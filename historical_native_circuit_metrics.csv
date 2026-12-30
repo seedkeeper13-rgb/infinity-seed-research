@@ -1,0 +1,4 @@
+﻿Study,Metric,Original,Optimized,Reduction percent,Source status,Limitation
+QERP061,Native entangling gates,548,39,92.88321167883211,Prior research summary; fresh report check pending,Circuit structural metric; not measured electrical energy or speed
+QERP061,Total native gates,2412,891,63.059701492537314,Prior research summary; fresh report check pending,Circuit structural metric; not measured electrical energy or speed
+QERP061,Circuit depth,215,17,92.09302325581396,Prior research summary; fresh report check pending,Circuit structural metric; not measured electrical energy or speed
