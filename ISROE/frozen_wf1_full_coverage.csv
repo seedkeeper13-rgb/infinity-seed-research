@@ -1,0 +1,7 @@
+﻿dataset,historical_cases,full_coverage_accuracy_percent,balanced_accuracy_percent,brier,roc_auc,persistence_balanced_accuracy_percent,seasonal_balanced_accuracy_percent,source,limitations
+El Niño,283,92.23,92.24,0.0604,0.9746,81.25,91.89,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies
+Sunspots,114,92.11,91.16,0.0817,0.9318,73.34,62.45,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies
+CO2,892,73.21,72.95,0.1765,0.8199,56.41,69.69,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies
+Nile,30,70,70,0.2344,0.6978,30,,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies
+Unemployment,71,81.69,79.03,0.1535,0.8209,77.97,50,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies
+GDP,71,90.14,56.36,0.1081,0.6808,68.3,50,WF1 frozen real-world benchmark record (2026-09-07/08),Rounded historical metrics; no independent replication; not prospective; do not aggregate with other studies

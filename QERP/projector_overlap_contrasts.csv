@@ -1,0 +1,5 @@
+﻿study,comparison,estimate_fraction,sampling_lower_fraction,sampling_upper_fraction,relative_improvement_percent,scope
+QERP152,state_preserving minus original pooled,0.1190948486328125,0.07074567643172622,0.16744402083389878,17.433938662914077,"Raw target-projector estimate; nominal 95% simultaneous sampling-only bound under the plan assumptions; uncharacterized state-preparation, verifier and readout systematics excluded; no calibrated physical fidelity"
+QERP152,state_preserving minus measurement_preserving pooled,0.1473236083984375,0.09897443619735122,0.19567278059952378,22.49586430252337,"Raw target-projector estimate; nominal 95% simultaneous sampling-only bound under the plan assumptions; uncharacterized state-preparation, verifier and readout systematics excluded; no calibrated physical fidelity"
+QERP152,first paired difference (original then state_preserving),0.134857177734375,,,,Descriptive paired contrast; no separate interval reported
+QERP152,reversed paired difference (state_preserving then original),0.10333251953125,,,,Descriptive paired contrast; no separate interval reported

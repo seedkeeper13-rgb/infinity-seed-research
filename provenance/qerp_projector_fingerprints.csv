@@ -1,0 +1,6 @@
+﻿study,private_artifact_role,sha256,verification_scope
+QERP150,Ideal qualification report,9d18f89c7d2ca8a9059b4204d5e63793f185faba807d9da017ac52b92998f64b,Reported qualification digest; checked by native preparation controller
+QERP151,Native qualification report,d997163a8d7279db28ea9e899a4dee8da3d8abb84789de103132e172fff9c95e,Reported native qualification digest; pinned in physical execution controller
+QERP152,Pre-execution run plan,df3d91e02c18777a2b2925c1dedcafc4acac0149c5256591e707517b5bcd766e,Recorded before submission; preserved in final package
+QERP152,Final physical summary,71486633f86f37595db86e93de747dee708e15edf21a284d10c41dc24dbf1621,Owner recomputed digest after completion; matched console record
+QERP152,Final package SHA-256 manifest,63fc995196e2bd3024ab6397502c42f260ad0334cf705a80c5a328f0feb19392,Owner recomputed digest; all 35 listed file hashes matched

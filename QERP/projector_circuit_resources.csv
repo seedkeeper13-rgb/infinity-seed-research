@@ -1,0 +1,7 @@
+﻿study,level,metric,original,state_preserving,reduction_percent,scope
+QERP150–151,logical,total gates,42,30,28.571428571428573,Ideal preparation circuit structure; not elapsed time or electrical energy
+QERP150–151,logical,multi-qubit gates,13,1,92.3076923076923,Ideal preparation circuit structure; not elapsed time or electrical energy
+QERP150–151,logical,depth,14,2,85.71428571428571,Ideal preparation circuit structure; not elapsed time or electrical energy
+QERP150–151,native,total preparation operations,101,89,11.881188118811881,Ideal preparation circuit structure; not elapsed time or electrical energy
+QERP150–151,native,preparation CZ gates,22,10,54.54545454545455,Ideal preparation circuit structure; not elapsed time or electrical energy
+QERP150–151,native,preparation depth,51,37,27.45098039215686,Ideal preparation circuit structure; not elapsed time or electrical energy

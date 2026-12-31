@@ -1,0 +1,4 @@
+﻿study,variant,logical_gates,multi_qubit_gates,logical_depth,state_fidelity,measurement_tvd,state_equivalent,measurement_equivalent,source_status,scope
+QERP030,Original reference,42,13,14,1,0,True,True,Prior research handoff 2026-12-12; original report not freshly hash-checked,"Ideal state simulation reference, not QPU fidelity"
+QERP030,State-preserving,30,1,2,0.9999999999999951,0,True,True,Prior research handoff 2026-12-12; original report not freshly hash-checked,Ideal state simulation; reported reproduction by relocated benchmark
+QERP030,Measurement-preserving,17,1,2,0.8267410622793041,7.64633582145402e-17,False,True,Prior research handoff 2026-12-12; original report not freshly hash-checked,Ideal state simulation; equivalent measured probabilities do not imply equivalent quantum states
